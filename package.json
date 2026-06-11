@@ -14,7 +14,7 @@
     "db:start": "docker compose up -d",
     "db:stop": "docker compose down",
     "db:push": "prisma db push",
-    "db:deploy": "prisma db push",
+    "db:deploy": "prisma db push --accept-data-loss",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "db:seed": "tsx prisma/seed.ts"
