@@ -1,0 +1,11882 @@
+[
+  {
+    "option": 1,
+    "groups": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "EFGHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3F",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 2,
+    "groups": [
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "DFGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 3,
+    "groups": [
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "DEGHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 4,
+    "groups": [
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "DEFHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 5,
+    "groups": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "DEFGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 6,
+    "groups": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "DEFGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 7,
+    "groups": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "DEFGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 8,
+    "groups": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "DEFGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 9,
+    "groups": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "DEFGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 10,
+    "groups": [
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CFGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 11,
+    "groups": [
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CEGHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 12,
+    "groups": [
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CEFHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 13,
+    "groups": [
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CEFGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 14,
+    "groups": [
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CEFGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 15,
+    "groups": [
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CEFGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 16,
+    "groups": [
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "CEFGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 17,
+    "groups": [
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "CEFGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 18,
+    "groups": [
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 19,
+    "groups": [
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDFHIJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 20,
+    "groups": [
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDFGIJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 21,
+    "groups": [
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDFGHJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 22,
+    "groups": [
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDFGHIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 23,
+    "groups": [
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "CDFGHIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 24,
+    "groups": [
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "CDFGHIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 25,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 26,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 27,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 28,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 29,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "CDEGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 30,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "CDEGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 31,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEFIJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 32,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEFHJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 33,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEFHIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 34,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "CDEFHIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 35,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "CDEFHIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 36,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEFGJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 37,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEFGIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 38,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "CDEFGIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 39,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "CDEFGIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 40,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "CDEFGHKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 41,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "CDEFGHJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 42,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "CDEFGHJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 43,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "CDEFGHIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 44,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "CDEFGHIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 45,
+    "groups": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "CDEFGHIJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 46,
+    "groups": [
+      "B",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BFGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 47,
+    "groups": [
+      "B",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BEGHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3B",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 48,
+    "groups": [
+      "B",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BEFHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 49,
+    "groups": [
+      "B",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BEFGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 50,
+    "groups": [
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BEFGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 51,
+    "groups": [
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BEFGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 52,
+    "groups": [
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BEFGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 53,
+    "groups": [
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BEFGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 54,
+    "groups": [
+      "B",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 55,
+    "groups": [
+      "B",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDFHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 56,
+    "groups": [
+      "B",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDFGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 57,
+    "groups": [
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDFGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 58,
+    "groups": [
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDFGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 59,
+    "groups": [
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BDFGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 60,
+    "groups": [
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BDFGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 61,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 62,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 63,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 64,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 65,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BDEGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 66,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BDEGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 67,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEFIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 68,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEFHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 69,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEFHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 70,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BDEFHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 71,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BDEFHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 72,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEFGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 73,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEFGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 74,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BDEFGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 75,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BDEFGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 76,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BDEFGHKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 77,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BDEFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 78,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BDEFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 79,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "BDEFGHIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 80,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "BDEFGHIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 81,
+    "groups": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "BDEFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 82,
+    "groups": [
+      "B",
+      "C",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 83,
+    "groups": [
+      "B",
+      "C",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCFHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 84,
+    "groups": [
+      "B",
+      "C",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCFGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 85,
+    "groups": [
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCFGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 86,
+    "groups": [
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCFGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 87,
+    "groups": [
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCFGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 88,
+    "groups": [
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCFGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 89,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 90,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 91,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 92,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 93,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCEGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 94,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCEGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 95,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEFIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 96,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEFHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 97,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEFHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 98,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCEFHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 99,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCEFHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 100,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEFGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 101,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEFGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 102,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCEFGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 103,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCEFGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 104,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCEFGHKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 105,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCEFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 106,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCEFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 107,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "BCEFGHIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 108,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "BCEFGHIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 109,
+    "groups": [
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "BCEFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 110,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 111,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 112,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 113,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 114,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 115,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 116,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDFIJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 117,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDFHJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 118,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDFHIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 119,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDFHIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 120,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDFHIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 121,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDFGJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 122,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDFGIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 123,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDFGIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 124,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDFGIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 125,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDFGHKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 126,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDFGHJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 127,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 128,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "BCDFGHIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 129,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "BCDFGHIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 130,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "BCDFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 131,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 132,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 133,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 134,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDEHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 135,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDEHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 136,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 137,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3I",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 138,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDEGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 139,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDEGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 140,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEGHKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 141,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDEGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 142,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDEGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 143,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "BCDEGHIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 144,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "BCDEGHIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3H",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 145,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "BCDEGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 146,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEFJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3E",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 147,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEFIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 148,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDEFIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3E",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 149,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDEFIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3E",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 150,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEFHKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 151,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDEFHJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 152,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDEFHJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 153,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "BCDEFHIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 154,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "BCDEFHIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 155,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "BCDEFHIJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 156,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "K",
+      "L"
+    ],
+    "combinationKey": "BCDEFGKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3E",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 157,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "L"
+    ],
+    "combinationKey": "BCDEFGJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 158,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K"
+    ],
+    "combinationKey": "BCDEFGJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 159,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "L"
+    ],
+    "combinationKey": "BCDEFGIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3E",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 160,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K"
+    ],
+    "combinationKey": "BCDEFGIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3E",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 161,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J"
+    ],
+    "combinationKey": "BCDEFGIJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 162,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "combinationKey": "BCDEFGHL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 163,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K"
+    ],
+    "combinationKey": "BCDEFGHK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 164,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    "combinationKey": "BCDEFGHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3J",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 165,
+    "groups": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "combinationKey": "BCDEFGHI",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3H",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 166,
+    "groups": [
+      "A",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "AFGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 167,
+    "groups": [
+      "A",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "AEGHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3A",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 168,
+    "groups": [
+      "A",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "AEFHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 169,
+    "groups": [
+      "A",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "AEFGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 170,
+    "groups": [
+      "A",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "AEFGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 171,
+    "groups": [
+      "A",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "AEFGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 172,
+    "groups": [
+      "A",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "AEFGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 173,
+    "groups": [
+      "A",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "AEFGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 174,
+    "groups": [
+      "A",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 175,
+    "groups": [
+      "A",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADFHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 176,
+    "groups": [
+      "A",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADFGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 177,
+    "groups": [
+      "A",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADFGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 178,
+    "groups": [
+      "A",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADFGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 179,
+    "groups": [
+      "A",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ADFGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 180,
+    "groups": [
+      "A",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ADFGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 181,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 182,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 183,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 184,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 185,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ADEGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 186,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ADEGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 187,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEFIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 188,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEFHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 189,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEFHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 190,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ADEFHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 191,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ADEFHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 192,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEFGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 193,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEFGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 194,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ADEFGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 195,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ADEFGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 196,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ADEFGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 197,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ADEFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 198,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ADEFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 199,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ADEFGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 200,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ADEFGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 201,
+    "groups": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ADEFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 202,
+    "groups": [
+      "A",
+      "C",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 203,
+    "groups": [
+      "A",
+      "C",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACFHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 204,
+    "groups": [
+      "A",
+      "C",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACFGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 205,
+    "groups": [
+      "A",
+      "C",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACFGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 206,
+    "groups": [
+      "A",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACFGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 207,
+    "groups": [
+      "A",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACFGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 208,
+    "groups": [
+      "A",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACFGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 209,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 210,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 211,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 212,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 213,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACEGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 214,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACEGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 215,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEFIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 216,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEFHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 217,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEFHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 218,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACEFHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 219,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACEFHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 220,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEFGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 221,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEFGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 222,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACEFGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 223,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACEFGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 224,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACEFGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 225,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACEFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 226,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACEFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 227,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ACEFGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 228,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ACEFGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 229,
+    "groups": [
+      "A",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ACEFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 230,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 231,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 232,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 233,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 234,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 235,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 236,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDFIJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 237,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDFHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 238,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDFHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3F",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 239,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDFHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 240,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDFHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 241,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDFGJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 242,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDFGIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 243,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDFGIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 244,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDFGIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 245,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDFGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 246,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDFGHJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3H"
+    }
+  },
+  {
+    "option": 247,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 248,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ACDFGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 249,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ACDFGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 250,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ACDFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 251,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 252,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 253,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 254,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDEHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 255,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDEHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 256,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 257,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3I",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 258,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDEGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 259,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDEGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 260,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 261,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDEGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 262,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDEGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 263,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ACDEGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 264,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ACDEGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 265,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ACDEGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 266,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEFJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 267,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEFIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3I",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 268,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDEFIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 269,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDEFIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 270,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEFHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 271,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDEFHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 272,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDEFHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 273,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ACDEFHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 274,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ACDEFHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 275,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ACDEFHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 276,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ACDEFGKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 277,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ACDEFGJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 278,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ACDEFGJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 279,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ACDEFGIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 280,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ACDEFGIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 281,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ACDEFGIJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 282,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "combinationKey": "ACDEFGHL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3F",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 283,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K"
+    ],
+    "combinationKey": "ACDEFGHK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 284,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    "combinationKey": "ACDEFGHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3J",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 285,
+    "groups": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "combinationKey": "ACDEFGHI",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3E",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 286,
+    "groups": [
+      "A",
+      "B",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABGHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 287,
+    "groups": [
+      "A",
+      "B",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABFHIJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 288,
+    "groups": [
+      "A",
+      "B",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABFGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 289,
+    "groups": [
+      "A",
+      "B",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABFGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 290,
+    "groups": [
+      "A",
+      "B",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABFGHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 291,
+    "groups": [
+      "A",
+      "B",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABFGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 292,
+    "groups": [
+      "A",
+      "B",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABFGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 293,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEHIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 294,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEGIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 295,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEGHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 296,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEGHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 297,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABEGHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 298,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABEGHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3H",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 299,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEFIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 300,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEFHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 301,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEFHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 302,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABEFHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 303,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABEFHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 304,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEFGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 305,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEFGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 306,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABEFGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 307,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABEFGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 308,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABEFGHKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 309,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABEFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 310,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABEFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 311,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABEFGHIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 312,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABEFGHIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 313,
+    "groups": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABEFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 314,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDHIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 315,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 316,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 317,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDGHIKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 318,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 319,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 320,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDFIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 321,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDFHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 322,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDFHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 323,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDFHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 324,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDFHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 325,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDFGJKL",
+    "slots": {
+      "1A": "3F",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 326,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDFGIKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 327,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDFGIJL",
+    "slots": {
+      "1A": "3F",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 328,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDFGIJK",
+    "slots": {
+      "1A": "3F",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 329,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDFGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 330,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 331,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 332,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABDFGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 333,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABDFGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 334,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABDFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 335,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 336,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 337,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 338,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDEHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 339,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDEHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 340,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 341,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 342,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDEGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 343,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDEGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 344,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEGHKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 345,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDEGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 346,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDEGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 347,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABDEGHIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 348,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABDEGHIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 349,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABDEGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 350,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEFJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 351,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEFIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 352,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDEFIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 353,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDEFIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 354,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEFHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 355,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDEFHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 356,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDEFHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 357,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABDEFHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 358,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABDEFHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 359,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABDEFHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 360,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABDEFGKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 361,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABDEFGJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 362,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABDEFGJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 363,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABDEFGIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 364,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABDEFGIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 365,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABDEFGIJ",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 366,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "combinationKey": "ABDEFGHL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 367,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K"
+    ],
+    "combinationKey": "ABDEFGHK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 368,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    "combinationKey": "ABDEFGHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 369,
+    "groups": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "combinationKey": "ABDEFGHI",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 370,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCHIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 371,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCGIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 372,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCGHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 373,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCGHIKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 374,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCGHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 375,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCGHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 376,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCFIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 377,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCFHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 378,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCFHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 379,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCFHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 380,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCFHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 381,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCFGJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 382,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCFGIKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 383,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCFGIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 384,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCFGIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3F",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 385,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCFGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 386,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCFGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 387,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCFGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 388,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCFGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 389,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCFGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 390,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCFGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 391,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEIJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3C",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 392,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEHJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 393,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEHIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 394,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCEHIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 395,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCEHIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 396,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEGJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 397,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEGIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3A",
+      "1G": "3I",
+      "1I": "3C",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 398,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCEGIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 399,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCEGIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 400,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEGHKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 401,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCEGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 402,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCEGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 403,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCEGHIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 404,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCEGHIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3H",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 405,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCEGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 406,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEFJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 407,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEFIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 408,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCEFIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 409,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCEFIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 410,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEFHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 411,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCEFHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 412,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCEFHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 413,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCEFHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 414,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCEFHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 415,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCEFHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 416,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCEFGKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 417,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCEFGJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 418,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCEFGJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 419,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCEFGIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 420,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCEFGIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 421,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCEFGIJ",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 422,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "combinationKey": "ABCEFGHL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 423,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "K"
+    ],
+    "combinationKey": "ABCEFGHK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 424,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    "combinationKey": "ABCEFGHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 425,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "combinationKey": "ABCEFGHI",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 426,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDIJKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 427,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "H",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDHJKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 428,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "H",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDHIKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 429,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "H",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDHIJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 430,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDHIJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 431,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDGJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 432,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDGIKL",
+    "slots": {
+      "1A": "3I",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 433,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDGIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 434,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDGIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3G",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 435,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDGHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 436,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDGHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 437,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDGHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 438,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCDGHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 439,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCDGHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 440,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCDGHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 441,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDFJKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 442,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDFIKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 443,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDFIJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 444,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDFIJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 445,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDFHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3F",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 446,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDFHJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3H"
+    }
+  },
+  {
+    "option": 447,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDFHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 448,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCDFHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3F",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 449,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCDFHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3F",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 450,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCDFHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 451,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDFGKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 452,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDFGJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 453,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDFGJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 454,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCDFGIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 455,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCDFGIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 456,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCDFGIJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 457,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "combinationKey": "ABCDFGHL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3H"
+    }
+  },
+  {
+    "option": 458,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "K"
+    ],
+    "combinationKey": "ABCDFGHK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 459,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "J"
+    ],
+    "combinationKey": "ABCDFGHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 460,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "combinationKey": "ABCDFGHI",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 461,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "J",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDEJKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 462,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "I",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDEIKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3I",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 463,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "I",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDEIJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 464,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "I",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDEIJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 465,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDEHKL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 466,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDEHJL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 467,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDEHJK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 468,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCDEHIL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 469,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCDEHIK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 470,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "H",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCDEHIJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 471,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDEGKL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 472,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDEGJL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 473,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDEGJK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3J",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 474,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCDEGIL",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 475,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCDEGIK",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 476,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCDEGIJ",
+    "slots": {
+      "1A": "3E",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3I",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 477,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "L"
+    ],
+    "combinationKey": "ABCDEGHL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 478,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "K"
+    ],
+    "combinationKey": "ABCDEGHK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 479,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "J"
+    ],
+    "combinationKey": "ABCDEGHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 480,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "I"
+    ],
+    "combinationKey": "ABCDEGHI",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 481,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "K",
+      "L"
+    ],
+    "combinationKey": "ABCDEFKL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 482,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "J",
+      "L"
+    ],
+    "combinationKey": "ABCDEFJL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 483,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "J",
+      "K"
+    ],
+    "combinationKey": "ABCDEFJK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 484,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "L"
+    ],
+    "combinationKey": "ABCDEFIL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 485,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "K"
+    ],
+    "combinationKey": "ABCDEFIK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3I",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 486,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "I",
+      "J"
+    ],
+    "combinationKey": "ABCDEFIJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 487,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "L"
+    ],
+    "combinationKey": "ABCDEFHL",
+    "slots": {
+      "1A": "3H",
+      "1B": "3F",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3D",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 488,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "K"
+    ],
+    "combinationKey": "ABCDEFHK",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 489,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "J"
+    ],
+    "combinationKey": "ABCDEFHJ",
+    "slots": {
+      "1A": "3H",
+      "1B": "3J",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 490,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "H",
+      "I"
+    ],
+    "combinationKey": "ABCDEFHI",
+    "slots": {
+      "1A": "3H",
+      "1B": "3E",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 491,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "L"
+    ],
+    "combinationKey": "ABCDEFGL",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3L",
+      "1L": "3E"
+    }
+  },
+  {
+    "option": 492,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "K"
+    ],
+    "combinationKey": "ABCDEFGK",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3K"
+    }
+  },
+  {
+    "option": 493,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "J"
+    ],
+    "combinationKey": "ABCDEFGJ",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3J"
+    }
+  },
+  {
+    "option": 494,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I"
+    ],
+    "combinationKey": "ABCDEFGI",
+    "slots": {
+      "1A": "3C",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3D",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3E",
+      "1L": "3I"
+    }
+  },
+  {
+    "option": 495,
+    "groups": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "combinationKey": "ABCDEFGH",
+    "slots": {
+      "1A": "3H",
+      "1B": "3G",
+      "1D": "3B",
+      "1E": "3C",
+      "1G": "3A",
+      "1I": "3F",
+      "1K": "3D",
+      "1L": "3E"
+    }
+  }
+]

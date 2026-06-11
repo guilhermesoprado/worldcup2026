@@ -1,0 +1,75 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  username     String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model TournamentState {
+  id               String   @id @default(cuid())
+  name             String
+  season           String
+  currentPhase     String
+  currentRound     Int
+  registrationOpen Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Team {
+  id               String   @id
+  cartoleiroName   String
+  cartolaTeamName  String
+  cartolaTeamId    Int?
+  cartolaSlug      String?
+  cartolaShieldUrl String?
+  countryName      String   @unique
+  groupCode        String
+  groupPosition    Int
+  isActive         Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  homeMatches Match[] @relation("HomeTeam")
+  awayMatches Match[] @relation("AwayTeam")
+}
+
+model Match {
+  id                String   @id
+  phase             String
+  roundNumber       Int
+  groupCode         String?
+  bracketSlot       String?
+  homeTeamId        String?
+  awayTeamId        String?
+  homeScore         Float?
+  awayScore         Float?
+  resultType        String?
+  winnerTeamId      String?
+  loserTeamId       String?
+  isManualReview    Boolean  @default(false)
+  status            String   @default("pending")
+  sourceHomeMatchId String?
+  sourceHomeOutcome String?
+  sourceAwayMatchId String?
+  sourceAwayOutcome String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  homeTeam Team? @relation("HomeTeam", fields: [homeTeamId], references: [id], onDelete: SetNull)
+  awayTeam Team? @relation("AwayTeam", fields: [awayTeamId], references: [id], onDelete: SetNull)
+
+  @@index([phase, roundNumber])
+  @@index([bracketSlot])
+}
