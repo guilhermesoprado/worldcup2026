@@ -3,8 +3,7 @@ services:
     name: interacao-champs-2026
     runtime: node
     plan: free
-    buildCommand: npm install && npm run build
-    preDeployCommand: npm run db:deploy
+    buildCommand: npm install && npm run db:deploy && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
