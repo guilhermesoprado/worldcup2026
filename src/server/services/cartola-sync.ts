@@ -5,6 +5,7 @@ import {
   fetchCartolaCopaMarketStatus,
   fetchCartolaCopaScoredAthletes,
   fetchCartolaCopaTeamByRound,
+  summarizeCartolaError,
   type CartolaCopaScoredAthletesPayload,
   type CartolaCopaTeamPayload
 } from "./cartola-copa.js";
@@ -24,6 +25,31 @@ export type CartolaRoundSyncResult = {
   marketStatus: number;
   bolaRolando: boolean;
   mercadoPosRodada: boolean;
+  diagnostics: {
+    marketStatus: {
+      rodadaAtual: number;
+      statusMercado: number;
+      bolaRolando: boolean;
+      mercadoPosRodada: boolean;
+    };
+    leagueAuth: {
+      ok: boolean;
+      message: string;
+      statusCode: number | null;
+      url: string | null;
+    };
+    scoredAthletes: {
+      ok: boolean;
+      message: string;
+      statusCode: number | null;
+      url: string | null;
+    };
+    teamsAttempted: number;
+    teamsResolved: number;
+    usedLeagueScores: number;
+    usedFallbackScores: number;
+    teamErrorSamples: string[];
+  };
 };
 
 type SyncArgs = {
@@ -138,7 +164,27 @@ function resolveLiveTeamPointsFromPontuados(
   return sumAthletePointsFromPontuados(payload.atletas, payload.capitao_id, scoredAthletes);
 }
 
-function formatSyncMessage(mode: SyncMode, missingTeams: string[], updatedMatches: number) {
+function formatSyncMessage(
+  mode: SyncMode,
+  missingTeams: string[],
+  updatedMatches: number,
+  diagnostics: CartolaRoundSyncResult["diagnostics"]
+) {
+  if (updatedMatches === 0 && missingTeams.length > 0) {
+    const parts = [
+      `Nenhum confronto foi atualizado.`,
+      `Liga autenticada: ${diagnostics.leagueAuth.ok ? "ok" : diagnostics.leagueAuth.message}.`,
+      `Pontuados: ${diagnostics.scoredAthletes.ok ? "ok" : diagnostics.scoredAthletes.message}.`,
+      `Times resolvidos: ${diagnostics.teamsResolved}/${diagnostics.teamsAttempted}.`
+    ];
+
+    if (diagnostics.teamErrorSamples.length > 0) {
+      parts.push(`Amostra de erros: ${diagnostics.teamErrorSamples.join("; ")}.`);
+    }
+
+    return parts.join(" ");
+  }
+
   if (missingTeams.length > 0) {
     return `Sincronização com pendências: ${missingTeams.join("; ")}`;
   }
@@ -177,12 +223,35 @@ export async function synchronizeRoundFromCartola({
   const missingTeams: string[] = [];
   const leagueScoreByTeamId = new Map<number, number>();
   let scoredAthletes: CartolaCopaScoredAthletesPayload | null = null;
+  let usedLeagueScores = 0;
+  let usedFallbackScores = 0;
+  const teamErrorSamples: string[] = [];
+  let leagueAuthDiagnostic = {
+    ok: true,
+    message: "ok",
+    statusCode: null as number | null,
+    url: null as string | null
+  };
+  let scoredAthletesDiagnostic = {
+    ok: true,
+    message: "ok",
+    statusCode: null as number | null,
+    url: null as string | null
+  };
 
   if (mode === "live") {
     try {
       scoredAthletes = await fetchCartolaCopaScoredAthletes();
-    } catch {
+    } catch (error) {
       scoredAthletes = null;
+      const summary = summarizeCartolaError(error);
+      scoredAthletesDiagnostic = {
+        ok: false,
+        message: summary.message,
+        statusCode: summary.statusCode,
+        url: summary.url
+      };
+      missingTeams.push(`pontuados indisponível: ${summary.message}`);
     }
 
     try {
@@ -201,20 +270,30 @@ export async function synchronizeRoundFromCartola({
         leagueScoreByTeamId.set(leagueTeam.time_id, roundScore);
       }
     } catch (error) {
-      const message = error instanceof Error ? error.message : "LIVE_LEAGUE_UNAVAILABLE";
-      missingTeams.push(`liga autenticada indisponível: ${message}`);
+      const summary = summarizeCartolaError(error);
+      leagueAuthDiagnostic = {
+        ok: false,
+        message: summary.message,
+        statusCode: summary.statusCode,
+        url: summary.url
+      };
+      missingTeams.push(`liga autenticada indisponível: ${summary.message}`);
     }
   }
 
   for (const team of teams) {
     if (typeof team.cartolaTeamId !== "number") {
       missingTeams.push(`${team.countryName}: sem cartolaTeamId`);
+      if (teamErrorSamples.length < 8) {
+        teamErrorSamples.push(`${team.countryName}: sem cartolaTeamId`);
+      }
       continue;
     }
 
     const leagueRoundScore = leagueScoreByTeamId.get(team.cartolaTeamId);
     if (typeof leagueRoundScore === "number") {
       scoreByTeamId.set(team.cartolaTeamId, leagueRoundScore);
+      usedLeagueScores += 1;
       continue;
     }
 
@@ -225,9 +304,11 @@ export async function synchronizeRoundFromCartola({
           : await fetchCartolaCopaCurrentTeam(team.cartolaTeamId);
 
       if (mode === "snapshot" && payload.rodada_atual !== resolvedCartolaRound) {
-        missingTeams.push(
-          `${team.countryName}: rodada retornada ${payload.rodada_atual} difere da rodada esperada ${resolvedCartolaRound}`
-        );
+        const message = `${team.countryName}: rodada retornada ${payload.rodada_atual} difere da rodada esperada ${resolvedCartolaRound}`;
+        missingTeams.push(message);
+        if (teamErrorSamples.length < 8) {
+          teamErrorSamples.push(message);
+        }
         continue;
       }
 
@@ -236,9 +317,13 @@ export async function synchronizeRoundFromCartola({
           ? resolveLiveTeamPointsFromPontuados(payload, scoredAthletes)
           : payload.pontos ?? resolveFallbackTeamPoints(payload);
       scoreByTeamId.set(team.cartolaTeamId, resolvedPoints);
+      usedFallbackScores += 1;
     } catch (error) {
       const message = error instanceof Error ? error.message : "SYNC_ERROR";
       missingTeams.push(`${team.countryName}: ${message}`);
+      if (teamErrorSamples.length < 8) {
+        teamErrorSamples.push(`${team.countryName}: ${message}`);
+      }
     }
   }
 
@@ -324,6 +409,22 @@ export async function synchronizeRoundFromCartola({
     updatedMatches += 1;
   }
 
+  const diagnostics: CartolaRoundSyncResult["diagnostics"] = {
+    marketStatus: {
+      rodadaAtual: marketStatus.rodada_atual,
+      statusMercado: marketStatus.status_mercado,
+      bolaRolando: marketStatus.bola_rolando,
+      mercadoPosRodada: marketStatus.mercado_pos_rodada
+    },
+    leagueAuth: leagueAuthDiagnostic,
+    scoredAthletes: scoredAthletesDiagnostic,
+    teamsAttempted: teams.length,
+    teamsResolved: scoreByTeamId.size,
+    usedLeagueScores,
+    usedFallbackScores,
+    teamErrorSamples
+  };
+
   upsertRoundMetadata(database, phase, roundNumber, {
     cartolaRound: resolvedCartolaRound,
     lastMarketStatus: marketStatus.status_mercado,
@@ -335,7 +436,7 @@ export async function synchronizeRoundFromCartola({
         : marketStatus.bola_rolando
           ? "live_sync"
           : "awaiting_snapshot",
-    lastSyncMessage: formatSyncMessage(mode, missingTeams, updatedMatches)
+    lastSyncMessage: formatSyncMessage(mode, missingTeams, updatedMatches, diagnostics)
   });
 
   return {
@@ -344,6 +445,7 @@ export async function synchronizeRoundFromCartola({
     cartolaRound: resolvedCartolaRound,
     marketStatus: marketStatus.status_mercado,
     bolaRolando: marketStatus.bola_rolando,
-    mercadoPosRodada: marketStatus.mercado_pos_rodada
+    mercadoPosRodada: marketStatus.mercado_pos_rodada,
+    diagnostics
   };
 }

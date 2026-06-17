@@ -1,5 +1,19 @@
 import { env } from "../lib/env.js";
 
+export class CartolaApiError extends Error {
+  statusCode: number;
+  url: string;
+  authenticated: boolean;
+
+  constructor(message: string, options: { statusCode: number; url: string; authenticated: boolean }) {
+    super(message);
+    this.name = "CartolaApiError";
+    this.statusCode = options.statusCode;
+    this.url = options.url;
+    this.authenticated = options.authenticated;
+  }
+}
+
 export type CartolaCopaMarketStatus = {
   rodada_atual: number;
   status_mercado: number;
@@ -141,7 +155,11 @@ async function requestJson<T>(url: string, options: RequestOptions = {}) {
         ? String(payload.mensagem)
         : `HTTP_${response.status}`;
 
-    throw new Error(message);
+    throw new CartolaApiError(message, {
+      statusCode: response.status,
+      url,
+      authenticated: Boolean(options.authenticated)
+    });
   }
 
   return payload as T;
@@ -246,4 +264,34 @@ export function explainCartolaCopaAuthRequirement(error: unknown) {
   }
 
   return `Não foi possível autenticar na liga da Copa: ${message}.`;
+}
+
+export function summarizeCartolaError(error: unknown) {
+  if (error instanceof CartolaApiError) {
+    return {
+      type: error.name,
+      message: error.message,
+      statusCode: error.statusCode,
+      authenticated: error.authenticated,
+      url: error.url
+    };
+  }
+
+  if (error instanceof Error) {
+    return {
+      type: error.name,
+      message: error.message,
+      statusCode: null,
+      authenticated: null,
+      url: null
+    };
+  }
+
+  return {
+    type: "UnknownError",
+    message: "UNKNOWN_ERROR",
+    statusCode: null,
+    authenticated: null,
+    url: null
+  };
 }

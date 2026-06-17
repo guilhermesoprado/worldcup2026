@@ -22,7 +22,9 @@ import {
 import {
   explainCartolaCopaAuthRequirement,
   fetchAuthenticatedCartolaCopaLeague,
-  fetchCartolaCopaMarketStatus
+  fetchCartolaCopaMarketStatus,
+  fetchCartolaCopaScoredAthletes,
+  summarizeCartolaError
 } from "../services/cartola-copa.js";
 import { synchronizeRoundFromCartola } from "../services/cartola-sync.js";
 import {
@@ -271,6 +273,76 @@ adminRouter.get("/cartola/status", async (_request, response) => {
       message: error instanceof Error ? error.message : "Não foi possível consultar o status da Copa."
     });
   }
+});
+
+adminRouter.get("/cartola/diagnostics", async (_request, response) => {
+  const diagnostics = {
+    checkedAt: new Date().toISOString(),
+    marketStatus: null as Awaited<ReturnType<typeof fetchCartolaCopaMarketStatus>> | null,
+    scoredAthletes: {
+      ok: false,
+      message: "not_checked",
+      statusCode: null as number | null,
+      url: null as string | null
+    },
+    authenticatedLeague: {
+      ok: false,
+      message: "not_checked",
+      statusCode: null as number | null,
+      url: null as string | null,
+      teamsCount: 0
+    }
+  };
+
+  try {
+    diagnostics.marketStatus = await fetchCartolaCopaMarketStatus();
+  } catch {
+    diagnostics.marketStatus = null;
+  }
+
+  try {
+    const payload = await fetchCartolaCopaScoredAthletes();
+    diagnostics.scoredAthletes = {
+      ok: true,
+      message: "ok",
+      statusCode: 200,
+      url: "https://api.copa.cartola.globo.com/atletas/pontuados"
+    };
+
+    if (!payload.atletas || Object.keys(payload.atletas).length === 0) {
+      diagnostics.scoredAthletes.message = "EMPTY_PAYLOAD";
+    }
+  } catch (error) {
+    const summary = summarizeCartolaError(error);
+    diagnostics.scoredAthletes = {
+      ok: false,
+      message: summary.message,
+      statusCode: summary.statusCode,
+      url: summary.url
+    };
+  }
+
+  try {
+    const payload = await fetchAuthenticatedCartolaCopaLeague();
+    diagnostics.authenticatedLeague = {
+      ok: true,
+      message: "ok",
+      statusCode: 200,
+      url: `https://api.copa.cartola.globo.com/auth/liga/${process.env.CARTOLA_LEAGUE_SLUG ?? ""}`,
+      teamsCount: payload.times.length
+    };
+  } catch (error) {
+    const summary = summarizeCartolaError(error);
+    diagnostics.authenticatedLeague = {
+      ok: false,
+      message: summary.message,
+      statusCode: summary.statusCode,
+      url: summary.url,
+      teamsCount: 0
+    };
+  }
+
+  response.json({ diagnostics });
 });
 
 adminRouter.post("/teams/import/authenticated-league", async (_request, response) => {
