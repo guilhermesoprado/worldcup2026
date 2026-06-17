@@ -23,3 +23,21 @@ services:
         sync: false
       - key: DIRECT_URL
         sync: false
+      - key: CARTOLA_AUTH_TOKEN
+        sync: false
+      - key: CARTOLA_X_GLB_TAG
+        sync: false
+      - key: CARTOLA_X_GLB_APP
+        sync: false
+      - key: CARTOLA_X_GLB_AUTH
+        sync: false
+      - key: CARTOLA_LEAGUE_SLUG
+        sync: false
+      - key: CARTOLA_SYNC_INTERVAL_MINUTES
+        sync: false
+      - key: CARTOLA_AUTH_COOKIE
+        sync: false
+      - key: CARTOLA_AUTH_REFERER
+        sync: false
+      - key: CARTOLA_AUTH_ORIGIN
+        sync: false

@@ -53,6 +53,37 @@ function getWinningSide(match: MatchView) {
   return null;
 }
 
+function getDisplayScores(match: MatchView) {
+  const hasOfficialScore = match.homeScore != null && match.awayScore != null;
+  const hasLiveScore = match.liveHomeScore != null && match.liveAwayScore != null;
+
+  if (hasOfficialScore) {
+    return {
+      home: match.homeScore,
+      away: match.awayScore,
+      isLive: false
+    };
+  }
+
+  if (hasLiveScore) {
+    return {
+      home: match.liveHomeScore,
+      away: match.liveAwayScore,
+      isLive: true
+    };
+  }
+
+  return {
+    home: null,
+    away: null,
+    isLive: false
+  };
+}
+
+function formatDisplayScore(value: number | null) {
+  return value == null ? "-" : value.toFixed(2);
+}
+
 export function PublicHomePage({
   initialPhaseHint
 }: {
@@ -353,63 +384,71 @@ export function PublicHomePage({
                 )}
 
                 {selectedGroupMatches.map((match) => (
-                  <article
-                    key={match.id}
-                    className={
-                      getWinningSide(match) === "home"
-                        ? "public-match-result-card winner-home"
-                        : getWinningSide(match) === "away"
-                          ? "public-match-result-card winner-away"
-                          : "public-match-result-card"
-                    }
-                  >
-                    <div className="public-match-result-top">
-                      <span className="public-match-status">{getMatchStatusLabel(match.status)}</span>
-                      <span className="public-match-group">Grupo {match.groupCode}</span>
-                    </div>
+                  (() => {
+                    const displayScore = getDisplayScores(match);
 
-                    <div className="public-match-main">
-                      <div
+                    return (
+                      <article
+                        key={match.id}
                         className={
                           getWinningSide(match) === "home"
-                            ? "public-match-team is-winner"
-                            : "public-match-team"
+                            ? "public-match-result-card winner-home"
+                            : getWinningSide(match) === "away"
+                              ? "public-match-result-card winner-away"
+                              : "public-match-result-card"
                         }
                       >
-                        <div className="public-match-badge">
-                          <CountryFlag countryName={match.homeTeam?.countryName} />
+                        <div className="public-match-result-top">
+                          <span className="public-match-status">
+                            {displayScore.isLive ? "Parcial ao vivo" : getMatchStatusLabel(match.status)}
+                          </span>
+                          <span className="public-match-group">Grupo {match.groupCode}</span>
                         </div>
-                        <strong>{match.homeTeam?.countryName ?? "A definir"}</strong>
-                        <span>{match.homeTeam?.cartolaTeamName ?? "Time a definir"}</span>
-                      </div>
 
-                      <div className="public-match-score-block">
-                        {match.status === "completed" ? (
-                          <b>
-                            <span>{match.homeScore ?? "-"}</span>
-                            <small>VS</small>
-                            <span>{match.awayScore ?? "-"}</span>
-                          </b>
-                        ) : (
-                          <b>VS</b>
-                        )}
-                      </div>
+                        <div className="public-match-main">
+                          <div
+                            className={
+                              getWinningSide(match) === "home"
+                                ? "public-match-team is-winner"
+                                : "public-match-team"
+                            }
+                          >
+                            <div className="public-match-badge">
+                              <CountryFlag countryName={match.homeTeam?.countryName} />
+                            </div>
+                            <strong>{match.homeTeam?.countryName ?? "A definir"}</strong>
+                            <span>{match.homeTeam?.cartolaTeamName ?? "Time a definir"}</span>
+                          </div>
 
-                      <div
-                        className={
-                          getWinningSide(match) === "away"
-                            ? "public-match-team is-winner"
-                            : "public-match-team"
-                        }
-                      >
-                        <div className="public-match-badge">
-                          <CountryFlag countryName={match.awayTeam?.countryName} />
+                          <div className="public-match-score-block">
+                            {displayScore.home != null && displayScore.away != null ? (
+                              <b>
+                                <span>{formatDisplayScore(displayScore.home)}</span>
+                                <small>{displayScore.isLive ? "PARCIAL" : "VS"}</small>
+                                <span>{formatDisplayScore(displayScore.away)}</span>
+                              </b>
+                            ) : (
+                              <b>VS</b>
+                            )}
+                          </div>
+
+                          <div
+                            className={
+                              getWinningSide(match) === "away"
+                                ? "public-match-team is-winner"
+                                : "public-match-team"
+                            }
+                          >
+                            <div className="public-match-badge">
+                              <CountryFlag countryName={match.awayTeam?.countryName} />
+                            </div>
+                            <strong>{match.awayTeam?.countryName ?? "A definir"}</strong>
+                            <span>{match.awayTeam?.cartolaTeamName ?? "Time a definir"}</span>
+                          </div>
                         </div>
-                        <strong>{match.awayTeam?.countryName ?? "A definir"}</strong>
-                        <span>{match.awayTeam?.cartolaTeamName ?? "Time a definir"}</span>
-                      </div>
-                    </div>
-                  </article>
+                      </article>
+                    );
+                  })()
                 ))}
               </div>
             </article>
@@ -426,32 +465,42 @@ export function PublicHomePage({
 
           <div className="public-knockout-list">
             {knockoutMatches.map((match, index) => (
-              <article key={match.id} className="public-knockout-card">
-                <div className="public-match-result-top">
-                  <span className="public-match-status">{getPhaseLabel(selectedPhase)} {index + 1}</span>
-                  <span className="public-match-group">{match.bracketSlot ?? "Chave oficial"}</span>
-                </div>
+              (() => {
+                const displayScore = getDisplayScores(match);
 
-                <div className="public-knockout-teams">
-                  <div className="public-knockout-team">
-                    <CountryFlag countryName={match.homeTeam?.countryName} />
-                    <div>
-                      <strong>{match.homeTeam?.countryName ?? "A definir"}</strong>
-                      <span>{match.homeTeam?.cartolaTeamName ?? "Time a definir"}</span>
+                return (
+                  <article key={match.id} className="public-knockout-card">
+                    <div className="public-match-result-top">
+                      <span className="public-match-status">
+                        {displayScore.isLive
+                          ? `Parcial ${getPhaseLabel(selectedPhase)} ${index + 1}`
+                          : `${getPhaseLabel(selectedPhase)} ${index + 1}`}
+                      </span>
+                      <span className="public-match-group">{match.bracketSlot ?? "Chave oficial"}</span>
                     </div>
-                    <b>{match.homeScore ?? "-"}</b>
-                  </div>
 
-                  <div className="public-knockout-team">
-                    <CountryFlag countryName={match.awayTeam?.countryName} />
-                    <div>
-                      <strong>{match.awayTeam?.countryName ?? "A definir"}</strong>
-                      <span>{match.awayTeam?.cartolaTeamName ?? "Time a definir"}</span>
+                    <div className="public-knockout-teams">
+                      <div className="public-knockout-team">
+                        <CountryFlag countryName={match.homeTeam?.countryName} />
+                        <div>
+                          <strong>{match.homeTeam?.countryName ?? "A definir"}</strong>
+                          <span>{match.homeTeam?.cartolaTeamName ?? "Time a definir"}</span>
+                        </div>
+                        <b>{formatDisplayScore(displayScore.home)}</b>
+                      </div>
+
+                      <div className="public-knockout-team">
+                        <CountryFlag countryName={match.awayTeam?.countryName} />
+                        <div>
+                          <strong>{match.awayTeam?.countryName ?? "A definir"}</strong>
+                          <span>{match.awayTeam?.cartolaTeamName ?? "Time a definir"}</span>
+                        </div>
+                        <b>{formatDisplayScore(displayScore.away)}</b>
+                      </div>
                     </div>
-                    <b>{match.awayScore ?? "-"}</b>
-                  </div>
-                </div>
-              </article>
+                  </article>
+                );
+              })()
             ))}
           </div>
         </section>

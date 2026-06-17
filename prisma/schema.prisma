@@ -27,6 +27,24 @@ model TournamentState {
   updatedAt        DateTime @updatedAt
 }
 
+model RoundControl {
+  id                String   @id
+  phase             String
+  roundNumber       Int
+  isOpen            Boolean  @default(true)
+  state             String   @default("scheduled")
+  cartolaRound      Int?
+  lastMarketStatus  Int?
+  lastCartolaSyncAt DateTime?
+  lastSnapshotAt    DateTime?
+  lastSyncMessage   String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@unique([phase, roundNumber])
+  @@index([phase, roundNumber])
+}
+
 model Team {
   id               String   @id
   cartoleiroName   String
@@ -55,11 +73,17 @@ model Match {
   awayTeamId        String?
   homeScore         Float?
   awayScore         Float?
+  liveHomeScore     Float?
+  liveAwayScore     Float?
   resultType        String?
   winnerTeamId      String?
   loserTeamId       String?
   isManualReview    Boolean  @default(false)
   status            String   @default("pending")
+  scoreSource       String?
+  scoreSourceRound  Int?
+  scoreSyncedAt     DateTime?
+  liveScoreUpdatedAt DateTime?
   sourceHomeMatchId String?
   sourceHomeOutcome String?
   sourceAwayMatchId String?

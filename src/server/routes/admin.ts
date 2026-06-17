@@ -20,13 +20,27 @@ import {
   type ImportedCartolaTeamRow
 } from "../services/import-cartola.js";
 import {
+  explainCartolaCopaAuthRequirement,
+  fetchAuthenticatedCartolaCopaLeague,
+  fetchCartolaCopaMarketStatus
+} from "../services/cartola-copa.js";
+import { synchronizeRoundFromCartola } from "../services/cartola-sync.js";
+import {
   generateKnockoutMatches,
   propagateKnockoutTeams
 } from "../services/knockout.js";
+import {
+  assertRoundIsOpen,
+  buildDefaultRoundControl,
+  getRoundControl,
+  isRoundOpen,
+  setRoundOpenState,
+  upsertRoundMetadata
+} from "../services/round-control.js";
 
 const scoreSchema = z.object({
-  homeScore: z.number().min(0),
-  awayScore: z.number().min(0)
+  homeScore: z.number(),
+  awayScore: z.number()
 });
 
 const teamSchema = z.object({
@@ -57,6 +71,48 @@ const importSchema = z.object({
   cartolaLeagueJson: z.string().min(1)
 });
 
+const roundControlSchema = z.object({
+  phase: z.enum([
+    "GROUP_STAGE",
+    "ROUND_OF_32",
+    "ROUND_OF_16",
+    "QUARTERFINAL",
+    "SEMIFINAL",
+    "THIRD_PLACE",
+    "FINAL"
+  ] satisfies [Phase | "GROUP_STAGE", ...(Phase | "GROUP_STAGE")[]]),
+  roundNumber: z.number().min(1),
+  isOpen: z.boolean(),
+  cartolaRound: z.number().min(1).nullable().optional()
+});
+
+const roundResetSchema = z.object({
+  phase: z.enum([
+    "GROUP_STAGE",
+    "ROUND_OF_32",
+    "ROUND_OF_16",
+    "QUARTERFINAL",
+    "SEMIFINAL",
+    "THIRD_PLACE",
+    "FINAL"
+  ] satisfies [Phase | "GROUP_STAGE", ...(Phase | "GROUP_STAGE")[]]),
+  roundNumber: z.number().min(1)
+});
+
+const roundSyncSchema = z.object({
+  phase: z.enum([
+    "GROUP_STAGE",
+    "ROUND_OF_32",
+    "ROUND_OF_16",
+    "QUARTERFINAL",
+    "SEMIFINAL",
+    "THIRD_PLACE",
+    "FINAL"
+  ] satisfies [Phase | "GROUP_STAGE", ...(Phase | "GROUP_STAGE")[]]),
+  roundNumber: z.number().min(1),
+  cartolaRound: z.number().min(1).nullable().optional()
+});
+
 export const adminRouter = Router();
 
 adminRouter.use(requireAuth);
@@ -64,6 +120,7 @@ adminRouter.use(requireAuth);
 adminRouter.get("/dashboard", async (_request, response) => {
   const database = await readDatabase();
   const state = database.tournament;
+  const cartolaStatus = await fetchCartolaCopaMarketStatus().catch(() => null);
   const teams = [...database.teams].sort(
     (left, right) =>
       left.groupCode.localeCompare(right.groupCode) || left.groupPosition - right.groupPosition
@@ -86,12 +143,327 @@ adminRouter.get("/dashboard", async (_request, response) => {
 
   response.json({
     tournament: state,
+    cartolaStatus,
     groups: Object.fromEntries(standings),
     thirdPlaceRanking,
     matches,
+    roundControls: database.roundControls,
     knockoutReady: teams.length > 0 && database.matches.every((match) =>
       match.phase !== "GROUP_STAGE" || (match.homeScore != null && match.awayScore != null)
     )
+  });
+});
+
+adminRouter.get("/round-control", async (request, response) => {
+  const phase = request.query.phase;
+  const roundNumber = Number(request.query.roundNumber);
+
+  if (typeof phase !== "string" || Number.isNaN(roundNumber) || roundNumber < 1) {
+    response.status(400).json({ message: "Rodada inválida." });
+    return;
+  }
+
+  const database = await readDatabase();
+  const control = getRoundControl(database, phase as Phase | "GROUP_STAGE", roundNumber);
+
+  response.json({
+    roundControl: control ?? buildDefaultRoundControl(phase as Phase | "GROUP_STAGE", roundNumber)
+  });
+});
+
+adminRouter.put("/round-control", async (request, response) => {
+  const parsed = roundControlSchema.safeParse(request.body);
+
+  if (!parsed.success) {
+    response.status(400).json({ message: "Dados da rodada inválidos." });
+    return;
+  }
+
+  const roundControl = await withDatabase((database) =>
+    {
+      const control = setRoundOpenState(
+        database,
+        parsed.data.phase,
+        parsed.data.roundNumber,
+        parsed.data.isOpen
+      );
+
+      if (typeof parsed.data.cartolaRound === "number") {
+        upsertRoundMetadata(database, parsed.data.phase, parsed.data.roundNumber, {
+          cartolaRound: parsed.data.cartolaRound
+        });
+      }
+
+      return control;
+    }
+  );
+
+  response.json({
+    roundControl
+  });
+});
+
+adminRouter.post("/round-control/reset", async (request, response) => {
+  const parsed = roundResetSchema.safeParse(request.body);
+
+  if (!parsed.success) {
+    response.status(400).json({ message: "Dados da rodada inválidos." });
+    return;
+  }
+
+  const database = await readDatabase();
+
+  if (!isRoundOpen(database, parsed.data.phase, parsed.data.roundNumber)) {
+    response.status(400).json({ message: "A rodada está fechada e não pode ser resetada." });
+    return;
+  }
+
+  const updatedMatches = await withDatabase((mutableDatabase) => {
+    assertRoundIsOpen(mutableDatabase, parsed.data.phase, parsed.data.roundNumber);
+
+    const targetMatches = mutableDatabase.matches.filter(
+      (match) =>
+        match.phase === parsed.data.phase && match.roundNumber === parsed.data.roundNumber
+    );
+
+    const timestamp = new Date().toISOString();
+
+    for (const match of targetMatches) {
+      match.homeScore = null;
+      match.awayScore = null;
+      match.liveHomeScore = null;
+      match.liveAwayScore = null;
+      match.resultType = null;
+      match.winnerTeamId = null;
+      match.loserTeamId = null;
+      match.isManualReview = false;
+      match.status = "pending";
+      match.scoreSource = null;
+      match.scoreSourceRound = null;
+      match.scoreSyncedAt = null;
+      match.liveScoreUpdatedAt = null;
+      match.updatedAt = timestamp;
+    }
+
+    upsertRoundMetadata(mutableDatabase, parsed.data.phase, parsed.data.roundNumber, {
+      state: "scheduled",
+      lastCartolaSyncAt: null,
+      lastSnapshotAt: null,
+      lastSyncMessage: "Rodada resetada manualmente."
+    });
+
+    propagateKnockoutTeams(mutableDatabase);
+    return targetMatches.length;
+  });
+
+  response.json({
+    resetCount: updatedMatches,
+    message: `${updatedMatches} jogo(s) da rodada foram resetados.`
+  });
+});
+
+adminRouter.get("/cartola/status", async (_request, response) => {
+  try {
+    const marketStatus = await fetchCartolaCopaMarketStatus();
+    response.json({ marketStatus });
+  } catch (error) {
+    response.status(502).json({
+      message: error instanceof Error ? error.message : "Não foi possível consultar o status da Copa."
+    });
+  }
+});
+
+adminRouter.post("/teams/import/authenticated-league", async (_request, response) => {
+  let leaguePayload;
+
+  try {
+    leaguePayload = await fetchAuthenticatedCartolaCopaLeague();
+  } catch (error) {
+    response.status(400).json({
+      message: explainCartolaCopaAuthRequirement(error)
+    });
+    return;
+  }
+
+  let importedRows: ImportedCartolaTeamRow[];
+
+  try {
+    importedRows = parseCartolaLeaguePayload(JSON.stringify(leaguePayload));
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "IMPORT_ERROR";
+    response.status(400).json({
+      message: `A liga autenticada respondeu, mas o payload não pôde ser convertido: ${message}.`
+    });
+    return;
+  }
+
+  await withDatabase((database) => {
+    const timestamp = new Date().toISOString();
+    database.teams = importedRows.map((row) => ({
+      id: randomUUID(),
+      ...row,
+      isActive: true,
+      createdAt: timestamp,
+      updatedAt: timestamp
+    }));
+
+    const byGroupAndPosition = new Map(
+      database.teams.map((team) => [`${team.groupCode}-${team.groupPosition}`, team])
+    );
+
+    const matchCreates: MatchRecord[] = [];
+    for (const groupCode of [...new Set(database.teams.map((team) => team.groupCode))]) {
+      for (const pattern of GROUP_MATCH_PATTERNS) {
+        const homeTeam = byGroupAndPosition.get(`${groupCode}-${pattern.homePosition}`);
+        const awayTeam = byGroupAndPosition.get(`${groupCode}-${pattern.awayPosition}`);
+
+        if (!homeTeam || !awayTeam) {
+          continue;
+        }
+
+        matchCreates.push({
+          id: randomUUID(),
+          phase: "GROUP_STAGE",
+          roundNumber: pattern.roundNumber,
+          groupCode,
+          bracketSlot: null,
+          homeTeamId: homeTeam.id,
+          awayTeamId: awayTeam.id,
+          homeScore: null,
+          awayScore: null,
+          liveHomeScore: null,
+          liveAwayScore: null,
+          resultType: null,
+          winnerTeamId: null,
+          loserTeamId: null,
+          isManualReview: false,
+          status: "pending",
+          scoreSource: null,
+          scoreSourceRound: null,
+          scoreSyncedAt: null,
+          liveScoreUpdatedAt: null,
+          sourceHomeMatchId: null,
+          sourceHomeOutcome: null,
+          sourceAwayMatchId: null,
+          sourceAwayOutcome: null,
+          createdAt: timestamp,
+          updatedAt: timestamp
+        });
+      }
+    }
+
+    database.matches = matchCreates;
+  });
+
+  response.json({
+    importedCount: importedRows.length,
+    message: "Participantes importados a partir da liga autenticada da Copa."
+  });
+});
+
+adminRouter.post("/round-control/sync/live", async (request, response) => {
+  const parsed = roundSyncSchema.safeParse(request.body);
+
+  if (!parsed.success) {
+    response.status(400).json({ message: "Dados da sincronização inválidos." });
+    return;
+  }
+
+  try {
+    const result = await withDatabase((database) =>
+      synchronizeRoundFromCartola({
+        database,
+        phase: parsed.data.phase,
+        roundNumber: parsed.data.roundNumber,
+        cartolaRound: parsed.data.cartolaRound ?? null,
+        mode: "live"
+      })
+    );
+
+    response.json({
+      ...result,
+      message:
+        result.missingTeams.length > 0
+          ? `Parcial sincronizada com ${result.updatedMatches} confronto(s) e pendências em ${result.missingTeams.length} time(s).`
+          : `Parcial sincronizada com ${result.updatedMatches} confronto(s).`
+    });
+  } catch (error) {
+    response.status(400).json({
+      message:
+        error instanceof Error
+          ? error.message
+          : "Não foi possível sincronizar a parcial da rodada."
+    });
+  }
+});
+
+adminRouter.post("/round-control/sync/snapshot", async (request, response) => {
+  const parsed = roundSyncSchema.safeParse(request.body);
+
+  if (!parsed.success) {
+    response.status(400).json({ message: "Dados da sincronização inválidos." });
+    return;
+  }
+
+  try {
+    const result = await withDatabase((database) =>
+      synchronizeRoundFromCartola({
+        database,
+        phase: parsed.data.phase,
+        roundNumber: parsed.data.roundNumber,
+        cartolaRound: parsed.data.cartolaRound ?? null,
+        mode: "snapshot"
+      }).then((syncResult) => {
+        propagateKnockoutTeams(database);
+        return syncResult;
+      })
+    );
+
+    response.json({
+      ...result,
+      message:
+        result.missingTeams.length > 0
+          ? `Snapshot final capturado com ${result.updatedMatches} confronto(s), mas ainda há ${result.missingTeams.length} pendência(s).`
+          : `Snapshot final capturado com ${result.updatedMatches} confronto(s).`
+    });
+  } catch (error) {
+    response.status(400).json({
+      message:
+        error instanceof Error
+          ? error.message
+          : "Não foi possível capturar o snapshot final da rodada."
+    });
+  }
+});
+
+adminRouter.post("/round-control/homologate", async (request, response) => {
+  const parsed = roundSyncSchema.safeParse(request.body);
+
+  if (!parsed.success) {
+    response.status(400).json({ message: "Dados da homologação inválidos." });
+    return;
+  }
+
+  const roundControl = await withDatabase((database) => {
+    const control = setRoundOpenState(
+      database,
+      parsed.data.phase,
+      parsed.data.roundNumber,
+      false
+    );
+
+    upsertRoundMetadata(database, parsed.data.phase, parsed.data.roundNumber, {
+      cartolaRound: parsed.data.cartolaRound ?? control.cartolaRound ?? null,
+      state: "homologated",
+      lastSyncMessage: "Rodada homologada e travada para edição."
+    });
+
+    return getRoundControl(database, parsed.data.phase, parsed.data.roundNumber);
+  });
+
+  response.json({
+    roundControl,
+    message: "Rodada homologada com sucesso."
   });
 });
 
@@ -248,11 +620,17 @@ adminRouter.post("/teams/import", async (request, response) => {
           awayTeamId: awayTeam.id,
           homeScore: null,
           awayScore: null,
+          liveHomeScore: null,
+          liveAwayScore: null,
           resultType: null,
           winnerTeamId: null,
           loserTeamId: null,
           isManualReview: false,
           status: "pending",
+          scoreSource: null,
+          scoreSourceRound: null,
+          scoreSyncedAt: null,
+          liveScoreUpdatedAt: null,
           sourceHomeMatchId: null,
           sourceHomeOutcome: null,
           sourceAwayMatchId: null,
@@ -292,10 +670,18 @@ adminRouter.post("/matches/:id/score", async (request, response) => {
     return;
   }
 
+  if (!isRoundOpen(database, match.phase, match.roundNumber)) {
+    response.status(400).json({ message: "A rodada está fechada para edição." });
+    return;
+  }
+
   let updateData: Record<string, unknown> = {
     homeScore: parsed.data.homeScore,
     awayScore: parsed.data.awayScore,
-    status: "completed"
+    status: "completed",
+    scoreSource: "manual",
+    scoreSourceRound: null,
+    scoreSyncedAt: new Date().toISOString()
   };
 
   if (match.phase === "GROUP_STAGE") {
@@ -354,6 +740,7 @@ adminRouter.post("/matches/:id/score", async (request, response) => {
   }
 
   const updatedMatch = await withDatabase((mutableDatabase) => {
+    assertRoundIsOpen(mutableDatabase, match.phase, match.roundNumber);
     const targetMatch = mutableDatabase.matches.find((entry) => entry.id === match.id);
 
     if (!targetMatch) {

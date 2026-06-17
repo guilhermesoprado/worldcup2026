@@ -53,15 +53,36 @@ export type MatchRecord = {
   awayTeamId: string | null;
   homeScore: number | null;
   awayScore: number | null;
+  liveHomeScore: number | null;
+  liveAwayScore: number | null;
   resultType: string | null;
   winnerTeamId: string | null;
   loserTeamId: string | null;
   isManualReview: boolean;
   status: string;
+  scoreSource: string | null;
+  scoreSourceRound: number | null;
+  scoreSyncedAt: string | null;
+  liveScoreUpdatedAt: string | null;
   sourceHomeMatchId: string | null;
   sourceHomeOutcome: "WINNER" | "LOSER" | null;
   sourceAwayMatchId: string | null;
   sourceAwayOutcome: "WINNER" | "LOSER" | null;
+  createdAt: string;
+  updatedAt: string;
+};
+
+export type RoundControlRecord = {
+  id: string;
+  phase: Phase | "GROUP_STAGE";
+  roundNumber: number;
+  isOpen: boolean;
+  state: string;
+  cartolaRound: number | null;
+  lastMarketStatus: number | null;
+  lastCartolaSyncAt: string | null;
+  lastSnapshotAt: string | null;
+  lastSyncMessage: string | null;
   createdAt: string;
   updatedAt: string;
 };
@@ -71,6 +92,7 @@ export type DatabaseRecord = {
   tournament: TournamentStateRecord;
   teams: TeamRecord[];
   matches: MatchRecord[];
+  roundControls: RoundControlRecord[];
 };
 
 const legacyDatabasePath = resolve(process.cwd(), "data", "database.json");
@@ -142,11 +164,17 @@ function serializeMatch(record: {
   awayTeamId: string | null;
   homeScore: number | null;
   awayScore: number | null;
+  liveHomeScore: number | null;
+  liveAwayScore: number | null;
   resultType: string | null;
   winnerTeamId: string | null;
   loserTeamId: string | null;
   isManualReview: boolean;
   status: string;
+  scoreSource: string | null;
+  scoreSourceRound: number | null;
+  scoreSyncedAt: Date | null;
+  liveScoreUpdatedAt: Date | null;
   sourceHomeMatchId: string | null;
   sourceHomeOutcome: string | null;
   sourceAwayMatchId: string | null;
@@ -159,6 +187,32 @@ function serializeMatch(record: {
     phase: record.phase as Phase | "GROUP_STAGE",
     sourceHomeOutcome: record.sourceHomeOutcome as "WINNER" | "LOSER" | null,
     sourceAwayOutcome: record.sourceAwayOutcome as "WINNER" | "LOSER" | null,
+    scoreSyncedAt: record.scoreSyncedAt?.toISOString() ?? null,
+    liveScoreUpdatedAt: record.liveScoreUpdatedAt?.toISOString() ?? null,
+    createdAt: record.createdAt.toISOString(),
+    updatedAt: record.updatedAt.toISOString()
+  };
+}
+
+function serializeRoundControl(record: {
+  id: string;
+  phase: string;
+  roundNumber: number;
+  isOpen: boolean;
+  state: string;
+  cartolaRound: number | null;
+  lastMarketStatus: number | null;
+  lastCartolaSyncAt: Date | null;
+  lastSnapshotAt: Date | null;
+  lastSyncMessage: string | null;
+  createdAt: Date;
+  updatedAt: Date;
+}): RoundControlRecord {
+  return {
+    ...record,
+    phase: record.phase as Phase | "GROUP_STAGE",
+    lastCartolaSyncAt: record.lastCartolaSyncAt?.toISOString() ?? null,
+    lastSnapshotAt: record.lastSnapshotAt?.toISOString() ?? null,
     createdAt: record.createdAt.toISOString(),
     updatedAt: record.updatedAt.toISOString()
   };
@@ -206,11 +260,17 @@ function buildSeedDatabase(passwordHash: string): DatabaseRecord {
         awayTeamId: awayTeam.id,
         homeScore: null,
         awayScore: null,
+        liveHomeScore: null,
+        liveAwayScore: null,
         resultType: null,
         winnerTeamId: null,
         loserTeamId: null,
         isManualReview: false,
         status: "pending",
+        scoreSource: null,
+        scoreSourceRound: null,
+        scoreSyncedAt: null,
+        liveScoreUpdatedAt: null,
         sourceHomeMatchId: null,
         sourceHomeOutcome: null,
         sourceAwayMatchId: null,
@@ -242,13 +302,24 @@ function buildSeedDatabase(passwordHash: string): DatabaseRecord {
       updatedAt: timestamp
     },
     teams,
-    matches
+    matches,
+    roundControls: []
   };
 }
 
 async function replaceDatabaseSnapshot(database: DatabaseRecord) {
+  const roundControls = database.roundControls ?? [];
+
   await prisma.$transaction(async (tx) => {
+    const roundControlRepository = (tx as typeof tx & {
+      roundControl: {
+        deleteMany: () => Promise<unknown>;
+        createMany: (args: { data: Array<Record<string, unknown>> }) => Promise<unknown>;
+      };
+    }).roundControl;
+
     await tx.match.deleteMany();
+    await roundControlRepository.deleteMany();
     await tx.team.deleteMany();
     await tx.tournamentState.deleteMany();
     await tx.adminUser.deleteMany();
@@ -285,10 +356,24 @@ async function replaceDatabaseSnapshot(database: DatabaseRecord) {
       await tx.match.createMany({
         data: database.matches.map((match) => ({
           ...match,
+          scoreSyncedAt: match.scoreSyncedAt ? new Date(match.scoreSyncedAt) : null,
+          liveScoreUpdatedAt: match.liveScoreUpdatedAt ? new Date(match.liveScoreUpdatedAt) : null,
           sourceHomeOutcome: match.sourceHomeOutcome,
           sourceAwayOutcome: match.sourceAwayOutcome,
           createdAt: new Date(match.createdAt),
           updatedAt: new Date(match.updatedAt)
+        }))
+      });
+    }
+
+    if (roundControls.length > 0) {
+      await roundControlRepository.createMany({
+        data: roundControls.map((control) => ({
+          ...control,
+          lastCartolaSyncAt: control.lastCartolaSyncAt ? new Date(control.lastCartolaSyncAt) : null,
+          lastSnapshotAt: control.lastSnapshotAt ? new Date(control.lastSnapshotAt) : null,
+          createdAt: new Date(control.createdAt),
+          updatedAt: new Date(control.updatedAt)
         }))
       });
     }
@@ -315,7 +400,28 @@ export async function initializeDatabase() {
 }
 
 export async function readDatabase(): Promise<DatabaseRecord> {
-  const [adminUsers, tournament, teams, matches] = await Promise.all([
+  const roundControlRepository = prisma as typeof prisma & {
+    roundControl: {
+      findMany: (args: { orderBy: Array<Record<string, "asc" | "desc">> }) => Promise<
+        Array<{
+          id: string;
+          phase: string;
+          roundNumber: number;
+          isOpen: boolean;
+          state: string;
+          cartolaRound: number | null;
+          lastMarketStatus: number | null;
+          lastCartolaSyncAt: Date | null;
+          lastSnapshotAt: Date | null;
+          lastSyncMessage: string | null;
+          createdAt: Date;
+          updatedAt: Date;
+        }>
+      >;
+    };
+  };
+
+  const [adminUsers, tournament, teams, matches, roundControls] = await Promise.all([
     prisma.adminUser.findMany({
       orderBy: { createdAt: "asc" }
     }),
@@ -325,6 +431,9 @@ export async function readDatabase(): Promise<DatabaseRecord> {
     }),
     prisma.match.findMany({
       orderBy: [{ createdAt: "asc" }]
+    }),
+    roundControlRepository.roundControl.findMany({
+      orderBy: [{ phase: "asc" }, { roundNumber: "asc" }]
     })
   ]);
 
@@ -336,7 +445,8 @@ export async function readDatabase(): Promise<DatabaseRecord> {
     adminUsers: adminUsers.map(serializeAdminUser),
     tournament: serializeTournament(tournament),
     teams: teams.map(serializeTeam),
-    matches: matches.map(serializeMatch)
+    matches: matches.map(serializeMatch),
+    roundControls: roundControls.map(serializeRoundControl)
   };
 }
 

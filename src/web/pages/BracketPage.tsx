@@ -5,6 +5,37 @@ import { CountryFlag } from "../components/CountryFlag";
 import { getPhaseLabel } from "../lib/phases";
 import type { MatchView } from "../types";
 
+function getDisplayScores(match: MatchView) {
+  const hasOfficialScore = match.homeScore != null && match.awayScore != null;
+  const hasLiveScore = match.liveHomeScore != null && match.liveAwayScore != null;
+
+  if (hasOfficialScore) {
+    return {
+      home: match.homeScore,
+      away: match.awayScore,
+      isLive: false
+    };
+  }
+
+  if (hasLiveScore) {
+    return {
+      home: match.liveHomeScore,
+      away: match.liveAwayScore,
+      isLive: true
+    };
+  }
+
+  return {
+    home: null,
+    away: null,
+    isLive: false
+  };
+}
+
+function formatDisplayScore(value: number | null) {
+  return value == null ? "-" : value.toFixed(2);
+}
+
 export function BracketPage({ mode }: { mode: "public" | "admin" }) {
   const [matches, setMatches] = useState<MatchView[]>([]);
   const [isAuthed, setIsAuthed] = useState<boolean | null>(mode === "public" ? true : null);
@@ -82,26 +113,32 @@ export function BracketPage({ mode }: { mode: "public" | "admin" }) {
             <h3>{getPhaseLabel(phase)}</h3>
             <div className="match-list">
               {phaseMatches.map((match) => (
-                <article key={match.id} className="match-card bracket-card">
-                  <div className="match-meta">
-                    <span>{match.bracketSlot}</span>
-                    <span>{match.status}</span>
-                  </div>
-                  <div className="bracket-team">
-                    <span>
-                      <CountryFlag countryName={match.homeTeam?.countryName} />
-                      {match.homeTeam?.countryName ?? "A definir"}
-                    </span>
-                    <strong>{match.homeScore ?? "-"}</strong>
-                  </div>
-                  <div className="bracket-team">
-                    <span>
-                      <CountryFlag countryName={match.awayTeam?.countryName} />
-                      {match.awayTeam?.countryName ?? "A definir"}
-                    </span>
-                    <strong>{match.awayScore ?? "-"}</strong>
-                  </div>
-                </article>
+                (() => {
+                  const displayScore = getDisplayScores(match);
+
+                  return (
+                    <article key={match.id} className="match-card bracket-card">
+                      <div className="match-meta">
+                        <span>{match.bracketSlot}</span>
+                        <span>{displayScore.isLive ? "parcial" : match.status}</span>
+                      </div>
+                      <div className="bracket-team">
+                        <span>
+                          <CountryFlag countryName={match.homeTeam?.countryName} />
+                          {match.homeTeam?.countryName ?? "A definir"}
+                        </span>
+                        <strong>{formatDisplayScore(displayScore.home)}</strong>
+                      </div>
+                      <div className="bracket-team">
+                        <span>
+                          <CountryFlag countryName={match.awayTeam?.countryName} />
+                          {match.awayTeam?.countryName ?? "A definir"}
+                        </span>
+                        <strong>{formatDisplayScore(displayScore.away)}</strong>
+                      </div>
+                    </article>
+                  );
+                })()
               ))}
             </div>
           </div>

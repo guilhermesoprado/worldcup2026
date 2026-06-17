@@ -133,11 +133,17 @@ export function generateKnockoutMatches(
       awayTeamId: awayTeam.id,
       homeScore: null,
       awayScore: null,
+      liveHomeScore: null,
+      liveAwayScore: null,
       resultType: null,
       winnerTeamId: null,
       loserTeamId: null,
       isManualReview: false,
       status: "pending",
+      scoreSource: null,
+      scoreSourceRound: null,
+      scoreSyncedAt: null,
+      liveScoreUpdatedAt: null,
       sourceHomeMatchId: null,
       sourceHomeOutcome: null,
       sourceAwayMatchId: null,
@@ -157,11 +163,17 @@ export function generateKnockoutMatches(
     awayTeamId: null,
     homeScore: null,
     awayScore: null,
+    liveHomeScore: null,
+    liveAwayScore: null,
     resultType: null,
     winnerTeamId: null,
     loserTeamId: null,
     isManualReview: false,
     status: "pending",
+    scoreSource: null,
+    scoreSourceRound: null,
+    scoreSyncedAt: null,
+    liveScoreUpdatedAt: null,
     sourceHomeMatchId: definition.sourceHomeMatchId,
     sourceHomeOutcome: definition.sourceHomeOutcome,
     sourceAwayMatchId: definition.sourceAwayMatchId,
@@ -197,10 +209,16 @@ export function propagateKnockoutTeams(database: DatabaseRecord) {
       match.status = "pending";
       match.homeScore = null;
       match.awayScore = null;
+      match.liveHomeScore = null;
+      match.liveAwayScore = null;
       match.resultType = null;
       match.winnerTeamId = null;
       match.loserTeamId = null;
       match.isManualReview = false;
+      match.scoreSource = null;
+      match.scoreSourceRound = null;
+      match.scoreSyncedAt = null;
+      match.liveScoreUpdatedAt = null;
     }
   }
 }

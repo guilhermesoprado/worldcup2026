@@ -2238,6 +2238,62 @@ label {
   color: var(--text-strong);
 }
 
+.round-control-panel,
+.import-panel {
+  position: relative;
+}
+
+.round-control-panel.closed,
+.import-panel.disabled,
+.matches-table-shell.locked {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(244, 247, 251, 0.94)),
+    linear-gradient(135deg, rgba(211, 72, 91, 0.045), transparent 45%);
+}
+
+.round-control-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.round-control-header h3 {
+  margin: 0;
+  font-size: 1.24rem;
+  color: var(--text-strong);
+}
+
+.round-control-copy {
+  max-width: 72ch;
+  margin: 10px 0 0;
+}
+
+.round-lock-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(11, 20, 36, 0.08);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.round-lock-pill.open {
+  background: rgba(64, 201, 162, 0.16);
+  color: #0a6f39;
+}
+
+.round-lock-pill.closed {
+  background: rgba(211, 72, 91, 0.1);
+  color: #9f3344;
+}
+
 .matches-toolbar {
   display: flex;
   justify-content: space-between;
@@ -2257,6 +2313,24 @@ label {
 .success-text {
   color: #0f7b42;
   font-weight: 700;
+}
+
+.matches-table-shell.locked input,
+.import-panel.disabled textarea {
+  background: #f3f6fa;
+  color: #92a0af;
+  cursor: not-allowed;
+}
+
+.danger-button {
+  border-color: rgba(211, 72, 91, 0.16);
+  color: #a33a4a;
+}
+
+.danger-button:hover:not(:disabled) {
+  background: rgba(211, 72, 91, 0.08);
+  border-color: rgba(211, 72, 91, 0.22);
+  box-shadow: 0 8px 18px rgba(163, 58, 74, 0.08);
 }
 
 .matches-table-shell {
@@ -2428,6 +2502,11 @@ label {
   color: #0a6f39;
 }
 
+.badge.danger {
+  background: rgba(211, 72, 91, 0.14);
+  color: #a33a4a;
+}
+
 .ranking-row,
 .filter-row,
 .button-row,
@@ -2523,6 +2602,7 @@ label {
   .matches-toolbar,
   .matches-filters,
   .matches-actions,
+  .round-control-header,
   .public-mode-bar,
   .admin-hero,
   .admin-hero-meta,
